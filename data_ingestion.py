@@ -18,3 +18,4 @@ for file_name in csv_files:
     print("\nHead:\n", df.head())
     print("\nMissing values:\n", df.isna().sum())
     print("\nDuplicate rows:", df.duplicated().sum())
+    

@@ -1,0 +1,110 @@
+MUTUAL FUND ANALYTICS PROJECT
+
+DAY 1 – DATA QUALITY REPORT
+
+Datasets Analyzed:
+
+1. Axis_Bluechip_nav.csv
+2. ICICI_Bluechip_nav.csv
+3. Kotak_Bluechip_nav.csv
+4. Nippon_Large_Cap_nav.csv
+5. SBI_Bluechip_nav.csv
+
+Dataset Structure:
+Each dataset contains the following columns:
+
+* date
+* nav
+
+Data Types:
+
+* date : string (object)
+* nav : float64
+
+Data Quality Assessment:
+
+1. Completeness
+
+* No missing values were found in any dataset.
+* Both date and nav columns are populated for all records.
+
+2. Duplicate Records
+
+* No duplicate rows were detected in any dataset.
+* Duplicate count = 0 for all files.
+
+3. Data Type Validation
+
+* NAV values are correctly stored as numeric (float64).
+* Date values are currently stored as strings and should be converted to datetime format during preprocessing.
+
+4. Consistency
+
+* All five datasets follow the same schema:
+
+  * date
+  * nav
+* Column names are consistent across all datasets.
+
+5. Validity
+
+* NAV values are positive numeric values.
+* Date values follow a consistent DD-MM-YYYY format.
+* No invalid or malformed records were observed.
+
+6. Dataset Size
+
+Axis_Bluechip_nav.csv
+
+* Rows: 3565
+* Columns: 2
+
+ICICI_Bluechip_nav.csv
+
+* Rows: 3307
+* Columns: 2
+
+Kotak_Bluechip_nav.csv
+
+* Rows: 3301
+* Columns: 2
+
+Nippon_Large_Cap_nav.csv
+
+* Rows: 3298
+* Columns: 2
+
+SBI_Bluechip_nav.csv
+
+* Rows: 3236
+* Columns: 2
+
+AMFI Scheme Codes Validated
+
+* 119551 : SBI Bluechip Fund
+* 120503 : ICICI Bluechip Fund
+* 118632 : Nippon Large Cap Fund
+* 119092 : Axis Bluechip Fund
+* 120841 : Kotak Bluechip Fund
+* 125497 : HDFC Top 100 Direct Fund
+
+Observations
+
+* Historical NAV data was successfully fetched from MFAPI.
+* All datasets are clean and ready for further preprocessing.
+* Date conversion to datetime format is recommended before analysis and visualization.
+* No missing values, duplicate records, or datatype issues were identified in the NAV column.
+
+Anomalies Observed
+
+1. Date column is stored as string and requires conversion to datetime format.
+2. Different funds contain different numbers of historical records.
+3. NAV files do not include scheme metadata such as fund house, category, or risk grade.
+4. Some dates are missing due to weekends and market holidays; this is expected and not considered a data quality issue.
+
+Overall data quality is high with no missing values, duplicate records, or invalid NAV values.
+
+Conclusion
+
+The collected NAV datasets exhibit high data quality and are suitable for further stages of the project,
+ including preprocessing, exploratory data analysis (EDA), dashboard development, and performance comparison of mutual fund schemes.
